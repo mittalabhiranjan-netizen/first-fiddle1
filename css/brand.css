@@ -1,0 +1,57 @@
+/* nabar */
+.logo{
+    width: 65px;
+}
+.navbar{
+    background:#00000082 !important;
+}
+.navbar-nav li{
+    padding: 0 10px;
+}
+.navbar-nav li a{
+    color: #fff !important;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+
+.moblogo{
+    display: none;
+}
+@media(max-width:768px) {
+    .moblogo{
+        display:block;
+    }
+    .logo{
+        display: none;
+    }
+    .navbar{
+        background: #fbac1b !important;
+    }
+
+    
+}
+
+.img123{
+    width: 80%;
+}
+.row {
+    margin-left: 20px;
+    margin-right:20px ;
+}
+.image{
+     width: 25%;
+   margin-right: 40px;
+   margin-bottom: 30px;
+   margin-left:30px ;
+   border: 2px solid;
+   padding: 2px;
+   transition: transform 0.5s ease;
+   align-items: center;
+}
+.footer{
+    background: #020306f0;
+    padding: 50px;
+    color: #fff;
+}
+
